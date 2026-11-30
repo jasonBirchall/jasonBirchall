@@ -15,7 +15,7 @@
 
 > 📦 67.7 kB Used in GitHub's Storage 
  > 
-> 🏆 816 Contributions in the Year 2026
+> 🏆 821 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -26,21 +26,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                4853 commits        ████████░░░░░░░░░░░░░░░░░   33.10 % 
-🌆 Daytime                8187 commits        ██████████████░░░░░░░░░░░   55.83 % 
-🌃 Evening                1619 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.04 % 
+🌞 Morning                4854 commits        ████████░░░░░░░░░░░░░░░░░   33.09 % 
+🌆 Daytime                8187 commits        ██████████████░░░░░░░░░░░   55.82 % 
+🌃 Evening                1623 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.06 % 
 🌙 Night                  4 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   1328 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.06 % 
-Tuesday                  5671 commits        ██████████░░░░░░░░░░░░░░░   38.68 % 
-Wednesday                2472 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.86 % 
-Thursday                 2158 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
-Friday                   1695 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
+Monday                   1328 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.05 % 
+Tuesday                  5671 commits        ██████████░░░░░░░░░░░░░░░   38.66 % 
+Wednesday                2472 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.85 % 
+Thursday                 2158 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.71 % 
+Friday                   1696 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
 Saturday                 1186 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
-Sunday                   153 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
+Sunday                   157 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
 ```
 
 
@@ -50,11 +50,11 @@ Sunday                   153 commits         ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-Markdown                 3 hrs 46 mins       ██████████░░░░░░░░░░░░░░░   40.11 % 
-Other                    2 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   22.20 % 
-sh                       48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.52 % 
-Diff                     46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
-Rust                     43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.67 % 
+Markdown                 4 hrs 25 mins       ████████████░░░░░░░░░░░░░   46.32 % 
+Other                    2 hrs 18 mins       ██████░░░░░░░░░░░░░░░░░░░   24.26 % 
+Diff                     46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
+Rust                     43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.55 % 
+Nix                      31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
 ```
 
 **I Mostly Code in Go** 
@@ -70,7 +70,7 @@ TypeScript               1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 00:14:52 UTC
+ Last Updated on 30/11/2026 00:59:24 UTC
 <!--END_SECTION:waka-->
 
 <!-- links -->
