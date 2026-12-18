@@ -9,13 +9,13 @@
 <h2>Metrics</h2>
 
 <!--START_SECTION:waka-->
-![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 67.8 kB Used in GitHub's Storage 
  > 
-> 🏆 976 Contributions in the Year 2026
+> 🏆 977 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -26,21 +26,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                5037 commits        ████████░░░░░░░░░░░░░░░░░   33.11 % 
-🌆 Daytime                8478 commits        ██████████████░░░░░░░░░░░   55.72 % 
-🌃 Evening                1696 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
+🌞 Morning                5145 commits        ████████░░░░░░░░░░░░░░░░░   33.14 % 
+🌆 Daytime                8648 commits        ██████████████░░░░░░░░░░░   55.70 % 
+🌃 Evening                1730 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
 🌙 Night                  4 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   1376 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
-Tuesday                  5891 commits        ██████████░░░░░░░░░░░░░░░   38.72 % 
-Wednesday                2561 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.83 % 
-Thursday                 2222 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.60 % 
-Friday                   1748 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
-Saturday                 1250 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
-Sunday                   167 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
+Monday                   1403 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
+Tuesday                  6012 commits        ██████████░░░░░░░░░░░░░░░   38.72 % 
+Wednesday                2614 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.84 % 
+Thursday                 2272 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
+Friday                   1775 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
+Saturday                 1280 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
+Sunday                   171 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
 ```
 
 
@@ -50,11 +50,11 @@ Sunday                   167 commits         ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-Markdown                 3 hrs 42 mins       ███████████████░░░░░░░░░░   61.61 % 
-Other                    48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
-Python                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
-YARA                     26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.23 % 
-Nix                      16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.69 % 
+Markdown                 3 hrs 48 mins       █████████████░░░░░░░░░░░░   51.79 % 
+Other                    2 hrs 2 mins        ███████░░░░░░░░░░░░░░░░░░   27.77 % 
+Python                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
+YARA                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.92 % 
+Nix                      16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
 ```
 
 **I Mostly Code in Go** 
@@ -70,7 +70,7 @@ TypeScript               1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 22:46:32 UTC
+ Last Updated on 18/12/2026 22:42:29 UTC
 <!--END_SECTION:waka-->
 
 <!-- links -->
