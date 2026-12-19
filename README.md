@@ -50,11 +50,11 @@ Sunday                   171 commits         ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-Markdown                 3 hrs 48 mins       █████████████░░░░░░░░░░░░   51.79 % 
-Other                    2 hrs 2 mins        ███████░░░░░░░░░░░░░░░░░░   27.77 % 
-Python                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
-YARA                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.92 % 
-Nix                      16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
+Markdown                 3 hrs 37 mins       █████████████░░░░░░░░░░░░   52.46 % 
+Other                    1 hr 47 mins        ██████░░░░░░░░░░░░░░░░░░░   25.86 % 
+Python                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
+YARA                     26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
+Nix                      16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
 ```
 
 **I Mostly Code in Go** 
@@ -70,7 +70,7 @@ TypeScript               1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 22:42:29 UTC
+ Last Updated on 19/12/2026 21:58:15 UTC
 <!--END_SECTION:waka-->
 
 <!-- links -->
