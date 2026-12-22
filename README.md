@@ -23,40 +23,6 @@
  > 
 > 🔑 7 Private Repositories 
  > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                5145 commits        ████████░░░░░░░░░░░░░░░░░   33.14 % 
-🌆 Daytime                8648 commits        ██████████████░░░░░░░░░░░   55.70 % 
-🌃 Evening                1730 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
-🌙 Night                  4 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
-```
-📅 **I'm Most Productive on Tuesday** 
-
-```text
-Monday                   1403 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
-Tuesday                  6012 commits        ██████████░░░░░░░░░░░░░░░   38.72 % 
-Wednesday                2614 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.84 % 
-Thursday                 2272 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
-Friday                   1775 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
-Saturday                 1280 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
-Sunday                   171 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Europe/London
-
-💬 Programming Languages: 
-Markdown                 3 hrs 37 mins       █████████████░░░░░░░░░░░░   52.46 % 
-Other                    1 hr 47 mins        ██████░░░░░░░░░░░░░░░░░░░   25.86 % 
-Python                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
-YARA                     26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
-Nix                      16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
-```
-
 **I Mostly Code in Go** 
 
 ```text
@@ -70,7 +36,7 @@ TypeScript               1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 22:13:24 UTC
+ Last Updated on 22/12/2026 01:20:34 UTC
 <!--END_SECTION:waka-->
 
 <!-- links -->
