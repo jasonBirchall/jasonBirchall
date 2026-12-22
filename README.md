@@ -13,30 +13,63 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 67.8 kB Used in GitHub's Storage 
+> 📦 68.1 kB Used in GitHub's Storage 
  > 
-> 🏆 977 Contributions in the Year 2026
+> 🏆 985 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 86 Public Repositories 
  > 
-> 🔑 7 Private Repositories 
+> 🔑 8 Private Repositories 
  > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                5198 commits        ████████░░░░░░░░░░░░░░░░░   33.14 % 
+🌆 Daytime                8738 commits        ██████████████░░░░░░░░░░░   55.71 % 
+🌃 Evening                1744 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.12 % 
+🌙 Night                  4 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+```
+📅 **I'm Most Productive on Tuesday** 
+
+```text
+Monday                   1416 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.03 % 
+Tuesday                  6075 commits        ██████████░░░░░░░░░░░░░░░   38.73 % 
+Wednesday                2641 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.84 % 
+Thursday                 2298 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.65 % 
+Friday                   1790 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
+Saturday                 1291 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
+Sunday                   173 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Europe/London
+
+💬 Programming Languages: 
+Other                    2 hrs 1 min         ████████████░░░░░░░░░░░░░   49.50 % 
+Markdown                 1 hr 27 mins        █████████░░░░░░░░░░░░░░░░   35.80 % 
+Python                   34 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
+JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+```
+
 **I Mostly Code in Go** 
 
 ```text
-Go                       15 repos            ███████░░░░░░░░░░░░░░░░░░   28.85 % 
-Python                   11 repos            █████░░░░░░░░░░░░░░░░░░░░   21.15 % 
-Shell                    6 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
-JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
-TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
+Go                       15 repos            ███████░░░░░░░░░░░░░░░░░░   28.30 % 
+Python                   12 repos            ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
+Shell                    6 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
+JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
+TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 % 
 ```
 
 
 
 
- Last Updated on 22/12/2026 01:20:34 UTC
+ Last Updated on 22/12/2026 23:51:23 UTC
 <!--END_SECTION:waka-->
 
 <!-- links -->
